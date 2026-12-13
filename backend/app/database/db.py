@@ -5,8 +5,10 @@ from __future__ import annotations
 import hashlib
 import hmac
 import json
+import logging
 import secrets
 import sqlite3
+import tempfile
 import uuid
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -14,6 +16,8 @@ from typing import Any
 
 from app.schemas.jobs import JobPosting
 from app.schemas.report import AnalysisHistoryItem, MarketReport
+
+logger = logging.getLogger(__name__)
 
 
 def _utc_now_iso() -> str:
@@ -47,7 +51,24 @@ class AnalysisRepository:
     def __init__(self, db_path: str) -> None:
         self.db_path = db_path
         if db_path != ":memory:":
-            Path(db_path).parent.mkdir(parents=True, exist_ok=True)
+            try:
+                Path(db_path).parent.mkdir(parents=True, exist_ok=True)
+                self._init_schema()
+                return
+            except (PermissionError, OSError, sqlite3.Error) as exc:
+                fallback = (
+                    Path(tempfile.gettempdir())
+                    / "talent_market_scout"
+                    / Path(db_path).name
+                )
+                fallback.parent.mkdir(parents=True, exist_ok=True)
+                logger.warning(
+                    "Database path '%s' is not writable (%s); falling back to '%s'.",
+                    db_path,
+                    exc,
+                    fallback,
+                )
+                self.db_path = str(fallback)
         self._init_schema()
 
     def _connect(self) -> sqlite3.Connection:

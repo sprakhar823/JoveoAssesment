@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import logging
 import sqlite3
+import tempfile
 from pathlib import Path
 from typing import Any
 
@@ -26,6 +28,9 @@ except ImportError:  # pragma: no cover
     SqliteSaver = None  # type: ignore[assignment]
 
 
+logger = logging.getLogger(__name__)
+
+
 def create_checkpointer(
     checkpoint_db_path: str | None = None,
     *,
@@ -35,9 +40,36 @@ def create_checkpointer(
     if use_memory or SqliteSaver is None or not checkpoint_db_path:
         return MemorySaver()
 
-    if checkpoint_db_path != ":memory:":
-        Path(checkpoint_db_path).parent.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(checkpoint_db_path, check_same_thread=False)
+    resolved_path = checkpoint_db_path
+    if resolved_path != ":memory:":
+        try:
+            Path(resolved_path).parent.mkdir(parents=True, exist_ok=True)
+            conn = sqlite3.connect(resolved_path, check_same_thread=False)
+            return SqliteSaver(conn)
+        except (PermissionError, OSError, sqlite3.Error) as exc:
+            fallback = (
+                Path(tempfile.gettempdir())
+                / "talent_market_scout"
+                / Path(resolved_path).name
+            )
+            try:
+                fallback.parent.mkdir(parents=True, exist_ok=True)
+                logger.warning(
+                    "Checkpoint DB path '%s' is not writable (%s); falling back to '%s'.",
+                    resolved_path,
+                    exc,
+                    fallback,
+                )
+                conn = sqlite3.connect(str(fallback), check_same_thread=False)
+                return SqliteSaver(conn)
+            except (PermissionError, OSError, sqlite3.Error) as inner_exc:
+                logger.warning(
+                    "SQLite checkpointer unavailable (%s); using MemorySaver.",
+                    inner_exc,
+                )
+                return MemorySaver()
+
+    conn = sqlite3.connect(resolved_path, check_same_thread=False)
     return SqliteSaver(conn)
 
 
