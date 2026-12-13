@@ -1,0 +1,499 @@
+{
+  "report_id": "rep_sample_ambig_02",
+  "thread_id": "thr_sample_ambiguous_02",
+  "generated_at": "2026-12-13T09:33:28.013303+00:00",
+  "role": "Backend Software Engineer",
+  "location": "Austin, TX",
+  "currency": "USD",
+  "executive_summary": "Across 8 unique active postings for Backend Software Engineer in Austin, TX, 8 named employers are hiring, with 7 roles posted in the last 7 days. Employer-disclosed annualized compensation shows a median of USD 149,000 across 8 records (100.0% disclosure). Core skills most frequently requested include PostgreSQL, AWS, Python, and the hiring outlook is Competitive.",
+  "hiring_outlook": {
+    "category": "Competitive",
+    "one_line_reason": "Steady hiring activity (8 postings across 8 employers) indicates multiple teams competing for similar profiles where pay transparency and JD clarity matter.",
+    "confidence": "Low",
+    "supply_data_caveat": "Candidate supply data (active applicant pool size and response rates) is not available from job-posting feeds alone; this outlook reflects observed demand, employer competition, skill density, and compensation signals."
+  },
+  "demand_analysis": {
+    "total_unique_postings": 8,
+    "total_raw_postings": 84,
+    "duplicates_removed": 76,
+    "unique_employers_count": 8,
+    "undisclosed_employer_count": 0,
+    "top_employers": [
+      {
+        "employer": "Fixture Austin Cloud",
+        "count": 1,
+        "share_pct": 12.5
+      },
+      {
+        "employer": "Fixture LoneStar SaaS",
+        "count": 1,
+        "share_pct": 12.5
+      },
+      {
+        "employer": "Fixture FinOps US",
+        "count": 1,
+        "share_pct": 12.5
+      },
+      {
+        "employer": "Fixture Platform Labs",
+        "count": 1,
+        "share_pct": 12.5
+      },
+      {
+        "employer": "Fixture ScaleAI Systems",
+        "count": 1,
+        "share_pct": 12.5
+      },
+      {
+        "employer": "Fixture Mobility Corp",
+        "count": 1,
+        "share_pct": 12.5
+      },
+      {
+        "employer": "Fixture Security Mesh",
+        "count": 1,
+        "share_pct": 12.5
+      },
+      {
+        "employer": "Fixture DataFlow Inc",
+        "count": 1,
+        "share_pct": 12.5
+      }
+    ],
+    "recency_last_24h": 1,
+    "recency_last_7d": 7,
+    "recency_last_14d": 8,
+    "recency_last_30d": 8,
+    "recency_older_or_unknown": 0,
+    "posting_trend": [
+      {
+        "date": "2026-12-05",
+        "count": 1
+      },
+      {
+        "date": "2026-12-06",
+        "count": 1
+      },
+      {
+        "date": "2026-12-07",
+        "count": 1
+      },
+      {
+        "date": "2026-12-08",
+        "count": 1
+      },
+      {
+        "date": "2026-12-09",
+        "count": 1
+      },
+      {
+        "date": "2026-12-10",
+        "count": 1
+      },
+      {
+        "date": "2026-12-11",
+        "count": 1
+      },
+      {
+        "date": "2026-12-12",
+        "count": 1
+      }
+    ],
+    "confidence": "Low",
+    "confidence_reason": "Low confidence: 8/8 records (100.0% coverage) falls below the 10-record or 25% coverage baseline."
+  },
+  "compensation_analysis": {
+    "currency": "USD",
+    "period": "annual",
+    "salary_records_used": 8,
+    "predicted_salaries_excluded": 0,
+    "unusable_salaries_excluded": 0,
+    "total_postings": 8,
+    "disclosure_rate_pct": 100.0,
+    "min_salary": 115000.0,
+    "max_salary": 186000.0,
+    "percentile_25": 140750.0,
+    "median_salary": 149000.0,
+    "percentile_75": 157250.0,
+    "middle_50_range": [
+      140750.0,
+      157250.0
+    ],
+    "salary_buckets": [
+      {
+        "range_label": "132,500 - 139,100",
+        "min_value": 132500.0,
+        "max_value": 139100.0,
+        "count": 2
+      },
+      {
+        "range_label": "139,100 - 145,700",
+        "min_value": 139100.0,
+        "max_value": 145700.0,
+        "count": 2
+      },
+      {
+        "range_label": "145,700 - 152,300",
+        "min_value": 145700.0,
+        "max_value": 152300.0,
+        "count": 0
+      },
+      {
+        "range_label": "152,300 - 158,900",
+        "min_value": 152300.0,
+        "max_value": 158900.0,
+        "count": 2
+      },
+      {
+        "range_label": "158,900 - 165,500",
+        "min_value": 158900.0,
+        "max_value": 165500.0,
+        "count": 2
+      }
+    ],
+    "conversion_notes": [],
+    "insufficient_data": false,
+    "confidence": "Low",
+    "confidence_reason": "Low confidence: 8/8 records (100.0% coverage) falls below the 10-record or 25% coverage baseline."
+  },
+  "skills_analysis": {
+    "postings_with_descriptions": 8,
+    "total_postings": 8,
+    "top_skills": [
+      {
+        "skill": "PostgreSQL",
+        "count": 6,
+        "percentage": 75.0,
+        "sample_posting_ids": [
+          "fixture_us_1",
+          "fixture_us_2",
+          "fixture_us_4",
+          "fixture_us_5",
+          "fixture_us_7"
+        ]
+      },
+      {
+        "skill": "AWS",
+        "count": 6,
+        "percentage": 75.0,
+        "sample_posting_ids": [
+          "fixture_us_1",
+          "fixture_us_2",
+          "fixture_us_4",
+          "fixture_us_5",
+          "fixture_us_7"
+        ]
+      },
+      {
+        "skill": "Python",
+        "count": 5,
+        "percentage": 62.5,
+        "sample_posting_ids": [
+          "fixture_us_1",
+          "fixture_us_3",
+          "fixture_us_4",
+          "fixture_us_6",
+          "fixture_us_7"
+        ]
+      },
+      {
+        "skill": "Docker",
+        "count": 5,
+        "percentage": 62.5,
+        "sample_posting_ids": [
+          "fixture_us_1",
+          "fixture_us_3",
+          "fixture_us_4",
+          "fixture_us_6",
+          "fixture_us_7"
+        ]
+      },
+      {
+        "skill": "Kubernetes",
+        "count": 3,
+        "percentage": 37.5,
+        "sample_posting_ids": [
+          "fixture_us_1",
+          "fixture_us_4",
+          "fixture_us_7"
+        ]
+      },
+      {
+        "skill": "REST APIs",
+        "count": 3,
+        "percentage": 37.5,
+        "sample_posting_ids": [
+          "fixture_us_1",
+          "fixture_us_4",
+          "fixture_us_7"
+        ]
+      },
+      {
+        "skill": "Kafka",
+        "count": 3,
+        "percentage": 37.5,
+        "sample_posting_ids": [
+          "fixture_us_2",
+          "fixture_us_5",
+          "fixture_us_8"
+        ]
+      },
+      {
+        "skill": "Java",
+        "count": 3,
+        "percentage": 37.5,
+        "sample_posting_ids": [
+          "fixture_us_2",
+          "fixture_us_5",
+          "fixture_us_8"
+        ]
+      },
+      {
+        "skill": "Spring Boot",
+        "count": 3,
+        "percentage": 37.5,
+        "sample_posting_ids": [
+          "fixture_us_2",
+          "fixture_us_5",
+          "fixture_us_8"
+        ]
+      },
+      {
+        "skill": "CI/CD",
+        "count": 3,
+        "percentage": 37.5,
+        "sample_posting_ids": [
+          "fixture_us_2",
+          "fixture_us_5",
+          "fixture_us_8"
+        ]
+      },
+      {
+        "skill": "FastAPI",
+        "count": 2,
+        "percentage": 25.0,
+        "sample_posting_ids": [
+          "fixture_us_3",
+          "fixture_us_6"
+        ]
+      },
+      {
+        "skill": "Redis",
+        "count": 2,
+        "percentage": 25.0,
+        "sample_posting_ids": [
+          "fixture_us_3",
+          "fixture_us_6"
+        ]
+      },
+      {
+        "skill": "Git",
+        "count": 2,
+        "percentage": 25.0,
+        "sample_posting_ids": [
+          "fixture_us_3",
+          "fixture_us_6"
+        ]
+      },
+      {
+        "skill": "Microservices",
+        "count": 2,
+        "percentage": 25.0,
+        "sample_posting_ids": [
+          "fixture_us_3",
+          "fixture_us_6"
+        ]
+      }
+    ],
+    "confidence": "Low",
+    "confidence_reason": "Low confidence: 8/8 records (100.0% coverage) falls below the 10-record or 25% coverage baseline."
+  },
+  "insights": [
+    {
+      "category": "demand",
+      "title": "Active Market Volume & Employer Breadth",
+      "finding": "8 unique postings found across 8 named employers",
+      "confidence": "Low",
+      "evidence_count": 8,
+      "sample_size": 8,
+      "explanation": "Low confidence: 8/8 records (100.0% coverage) falls below the 10-record or 25% coverage baseline."
+    },
+    {
+      "category": "demand",
+      "title": "Posting Recency Velocity",
+      "finding": "7 of 8 postings (87.5%) were published within the last 7 days.",
+      "confidence": "Low",
+      "evidence_count": 7,
+      "sample_size": 8,
+      "explanation": "Measures fresh active hiring demand vs stale listings."
+    },
+    {
+      "category": "compensation",
+      "title": "Disclosed Compensation Benchmark",
+      "finding": "Median annualized salary is USD 149,000 (Middle 50%: 140,750 - 157,250) across 8 disclosed records.",
+      "confidence": "Low",
+      "evidence_count": 8,
+      "sample_size": 8,
+      "explanation": "Low confidence: 8/8 records (100.0% coverage) falls below the 10-record or 25% coverage baseline."
+    },
+    {
+      "category": "skills",
+      "title": "Most Requested Core Capabilities",
+      "finding": "Top skills: PostgreSQL (75%), AWS (75%), Python (62%), Docker (62%), Kubernetes (38%)",
+      "confidence": "Low",
+      "evidence_count": 8,
+      "sample_size": 8,
+      "explanation": "Low confidence: 8/8 records (100.0% coverage) falls below the 10-record or 25% coverage baseline."
+    },
+    {
+      "category": "outlook",
+      "title": "Hiring Difficulty Assessment",
+      "finding": "Competitive: Steady hiring activity (8 postings across 8 employers) indicates multiple teams competing for similar profiles where pay transparency and JD clarity matter.",
+      "confidence": "Low",
+      "evidence_count": 8,
+      "sample_size": 8,
+      "explanation": "Candidate supply data (active applicant pool size and response rates) is not available from job-posting feeds alone; this outlook reflects observed demand, employer competition, skill density, and compensation signals."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Backend Software Engineer",
+    "alternative_titles": [
+      "Backend Engineer",
+      "Software Engineer - Backend",
+      "Server-Side Engineer"
+    ],
+    "suggested_salary_band": "USD 140,750 - 157,250 per year (Middle 50% observed range)",
+    "top_skills_to_emphasize": [
+      "PostgreSQL",
+      "AWS",
+      "Python",
+      "Docker",
+      "Kubernetes",
+      "REST APIs"
+    ],
+    "sourcing_notes": [
+      "Observed 8 distinct hiring employers; prioritize clear differentiation in job-ad copy.",
+      "Highlight top-requested skills (PostgreSQL, AWS, Python, Docker) early in the job description."
+    ]
+  },
+  "run_notes": {
+    "request_id": "sample_ambig_02",
+    "thread_id": "thr_sample_ambiguous_02",
+    "original_request": {
+      "role": "Engineer",
+      "location": "Texas",
+      "seniority": null,
+      "experience": null,
+      "employment_type": null,
+      "work_mode": "any",
+      "currency": "USD",
+      "additional_requirements": null
+    },
+    "clarification_questions": [
+      {
+        "id": "role_specialization",
+        "question": "What specific type of Engineer are you looking to hire?",
+        "placeholder": "e.g., Backend Software Engineer, Data Engineer, DevOps Engineer",
+        "suggestions": [
+          "Backend Engineer",
+          "Data Engineer",
+          "Full-Stack Engineer"
+        ]
+      },
+      {
+        "id": "location_scope",
+        "question": "Should the search target a specific city/metro within Texas, or the entire region?",
+        "placeholder": "e.g., Austin, TX or Entire Texas (Hybrid/Remote)",
+        "suggestions": [
+          "Major metro in Texas",
+          "All of Texas",
+          "Remote within Texas"
+        ]
+      },
+      {
+        "id": "experience_level",
+        "question": "What experience level or seniority band is required for this role?",
+        "placeholder": "e.g., 2-4 years (Mid-level) or 5+ years (Senior)",
+        "suggestions": [
+          "0-2 years (Junior)",
+          "2-5 years (Mid-level)",
+          "5+ years (Senior)"
+        ]
+      }
+    ],
+    "clarification_answers": {
+      "role_specialization": "Backend Software Engineer",
+      "location_scope": "Austin, TX",
+      "experience_level": "3-5 years"
+    },
+    "search_plan": {
+      "primary_title": "Backend Software Engineer",
+      "alternative_titles": [
+        "Backend Engineer",
+        "Software Engineer - Backend",
+        "Server-Side Engineer"
+      ],
+      "keywords": [
+        "Backend",
+        "Software",
+        "Engineer"
+      ],
+      "location": "Austin, TX",
+      "location_scope": "city",
+      "country_code": "us",
+      "experience_band": "3-5 years",
+      "date_range_days": 30,
+      "target_postings": 36,
+      "broadening_strategy": [
+        "Retry 1: Query alternative closely related job titles and core keywords.",
+        "Retry 2: Relax employment/date filters (up to 60 days) and broaden city to metro/state scope."
+      ],
+      "planned_queries": [
+        {
+          "what": "Backend Software Engineer",
+          "where": "Austin, TX",
+          "country": "us",
+          "max_days_old": 30,
+          "full_time": null,
+          "permanent": null,
+          "rationale": "Primary exact role title in target location."
+        },
+        {
+          "what": "Backend Engineer",
+          "where": "Austin, TX",
+          "country": "us",
+          "max_days_old": 30,
+          "full_time": null,
+          "permanent": null,
+          "rationale": "Primary close title variant to capture market breadth."
+        }
+      ]
+    },
+    "search_queries_executed": [
+      "us||backend software engineer||austin, tx",
+      "us||backend engineer||austin, tx",
+      "us||software engineer - backend||austin, tx",
+      "us||server-side engineer||austin, tx",
+      "us||backend software engineer||tx",
+      "us||backend engineer||tx"
+    ],
+    "raw_postings_fetched": 84,
+    "unique_postings_analyzed": 8,
+    "fetch_attempts": 3,
+    "broadening_retries_used": 2,
+    "batches_processed": 1,
+    "llm_provider_used": null,
+    "jobs_source_used": "labeled_test_fixture (live ADZUNA keys absent)",
+    "assumptions": [],
+    "warnings": [
+      "TEST FIXTURE DATA ONLY: Generated without live Adzuna credentials; records are labeled fixtures and do NOT represent live market research.",
+      "Only 8 unique postings found after maximum 2 broadening retries; continuing with small sample size and reduced confidence."
+    ],
+    "errors": [],
+    "limitations": [
+      "Job postings reflect active open demand only and do not measure candidate supply or applicant pool depth.",
+      "Skill frequencies rely on terms explicitly written in job titles and API description snippets.",
+      "Small sample size (8 postings) limits statistical stability and lowers confidence."
+    ]
+  }
+}

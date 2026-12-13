@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-paper: #f6f3ec;
+  --bg-dot: #d5cec0;
+  --bg-surface: #fcfaf5;
+  --bg-surface-alt: #f1ece1;
+  --bg-input: #fcf9f2;
+  --bg-obsidian: #111614;
+  --bg-obsidian-elevated: #19211e;
+  --ink-primary: #141816;
+  --ink-secondary: #4a524d;
+  --ink-muted: #767f79;
+  --accent-copper: #c85a32;
+  --accent-copper-soft: #f5e6df;
+  --accent-forest: #174637;
+  --accent-forest-soft: #ebf3ef;
+  --accent-gold: #c98a2c;
+  --border-hairline: #ddd6c8;
+  --border-strong: #c4bba8;
+}
+
+html.dark {
+  --bg-paper: #0a0e0c;
+  --bg-dot: #1b2420;
+  --bg-surface: #121815;
+  --bg-surface-alt: #18201c;
+  --bg-input: #0e1311;
+  --bg-obsidian: #0d1210;
+  --bg-obsidian-elevated: #17201c;
+  --ink-primary: #f2efe7;
+  --ink-secondary: #b9c2bd;
+  --ink-muted: #828d87;
+  --accent-copper: #e07a55;
+  --accent-copper-soft: #2c1a13;
+  --accent-forest: #349b78;
+  --accent-forest-soft: #102920;
+  --accent-gold: #e0a748;
+  --border-hairline: #232d29;
+  --border-strong: #32403a;
+}
+
+body {
+  background-color: var(--bg-paper);
+  color: var(--ink-primary);
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  background-image: radial-gradient(var(--bg-dot) 0.75px, transparent 0.75px);
+  background-size: 20px 20px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.editorial-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  color: var(--ink-primary);
+}
+
+.editorial-subsurface {
+  background-color: var(--bg-surface-alt);
+  border: 1px solid var(--border-hairline);
+}
+
+.editorial-input {
+  background-color: var(--bg-input);
+  border: 1px solid var(--border-strong);
+  color: var(--ink-primary);
+}
+
+.editorial-input::placeholder {
+  color: var(--ink-muted);
+}
+
+.obsidian-card {
+  background-color: var(--bg-obsidian);
+  color: #f6f3ec;
+  border: 1px solid #26302c;
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 1.8s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}

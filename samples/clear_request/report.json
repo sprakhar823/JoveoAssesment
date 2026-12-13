@@ -1,0 +1,481 @@
+{
+  "report_id": "rep_sample_clear_01",
+  "thread_id": "thr_sample_clear_01",
+  "generated_at": "2026-12-13T09:33:27.961331+00:00",
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "currency": "INR",
+  "executive_summary": "Across 12 unique active postings for Data Analyst in Bangalore, 12 named employers are hiring, with 8 roles posted in the last 7 days. Employer-disclosed annualized compensation shows a median of INR 1,262,500 across 12 records (100.0% disclosure). Core skills most frequently requested include SQL, Python, Excel, and the hiring outlook is Competitive.",
+  "hiring_outlook": {
+    "category": "Competitive",
+    "one_line_reason": "Steady hiring activity (12 postings across 12 employers) indicates multiple teams competing for similar profiles where pay transparency and JD clarity matter.",
+    "confidence": "Medium",
+    "supply_data_caveat": "Candidate supply data (active applicant pool size and response rates) is not available from job-posting feeds alone; this outlook reflects observed demand, employer competition, skill density, and compensation signals."
+  },
+  "demand_analysis": {
+    "total_unique_postings": 12,
+    "total_raw_postings": 36,
+    "duplicates_removed": 24,
+    "unique_employers_count": 12,
+    "undisclosed_employer_count": 0,
+    "top_employers": [
+      {
+        "employer": "Fixture Analytics Corp",
+        "count": 1,
+        "share_pct": 8.3
+      },
+      {
+        "employer": "Fixture FinTech Labs",
+        "count": 1,
+        "share_pct": 8.3
+      },
+      {
+        "employer": "Fixture Commerce India",
+        "count": 1,
+        "share_pct": 8.3
+      },
+      {
+        "employer": "Fixture Cloud Systems",
+        "count": 1,
+        "share_pct": 8.3
+      },
+      {
+        "employer": "Fixture Retail Insights",
+        "count": 1,
+        "share_pct": 8.3
+      },
+      {
+        "employer": "Fixture HealthTech",
+        "count": 1,
+        "share_pct": 8.3
+      },
+      {
+        "employer": "Fixture Mobility AI",
+        "count": 1,
+        "share_pct": 8.3
+      },
+      {
+        "employer": "Fixture Payments Group",
+        "count": 1,
+        "share_pct": 8.3
+      },
+      {
+        "employer": "Fixture Enterprise SaaS",
+        "count": 1,
+        "share_pct": 8.3
+      },
+      {
+        "employer": "Fixture Logistics Hub",
+        "count": 1,
+        "share_pct": 8.3
+      },
+      {
+        "employer": "Fixture Media Tech",
+        "count": 1,
+        "share_pct": 8.3
+      },
+      {
+        "employer": "Fixture Telecom Data",
+        "count": 1,
+        "share_pct": 8.3
+      }
+    ],
+    "recency_last_24h": 0,
+    "recency_last_7d": 8,
+    "recency_last_14d": 12,
+    "recency_last_30d": 12,
+    "recency_older_or_unknown": 0,
+    "posting_trend": [
+      {
+        "date": "2026-12-03",
+        "count": 1
+      },
+      {
+        "date": "2026-12-04",
+        "count": 1
+      },
+      {
+        "date": "2026-12-05",
+        "count": 1
+      },
+      {
+        "date": "2026-12-06",
+        "count": 1
+      },
+      {
+        "date": "2026-12-07",
+        "count": 1
+      },
+      {
+        "date": "2026-12-08",
+        "count": 1
+      },
+      {
+        "date": "2026-12-09",
+        "count": 1
+      },
+      {
+        "date": "2026-12-10",
+        "count": 1
+      },
+      {
+        "date": "2026-12-11",
+        "count": 2
+      },
+      {
+        "date": "2026-12-12",
+        "count": 2
+      }
+    ],
+    "confidence": "Medium",
+    "confidence_reason": "Medium confidence: 12/12 records (100.0% coverage); moderate sample or partial field coverage."
+  },
+  "compensation_analysis": {
+    "currency": "INR",
+    "period": "annual",
+    "salary_records_used": 12,
+    "predicted_salaries_excluded": 0,
+    "unusable_salaries_excluded": 0,
+    "total_postings": 12,
+    "disclosure_rate_pct": 100.0,
+    "min_salary": 800000.0,
+    "max_salary": 2000000.0,
+    "percentile_25": 1131250.0,
+    "median_salary": 1262500.0,
+    "percentile_75": 1525000.0,
+    "middle_50_range": [
+      1131250.0,
+      1525000.0
+    ],
+    "salary_buckets": [
+      {
+        "range_label": "1,000,000 - 1,140,000",
+        "min_value": 1000000.0,
+        "max_value": 1140000.0,
+        "count": 3
+      },
+      {
+        "range_label": "1,140,000 - 1,280,000",
+        "min_value": 1140000.0,
+        "max_value": 1280000.0,
+        "count": 3
+      },
+      {
+        "range_label": "1,280,000 - 1,420,000",
+        "min_value": 1280000.0,
+        "max_value": 1420000.0,
+        "count": 2
+      },
+      {
+        "range_label": "1,420,000 - 1,560,000",
+        "min_value": 1420000.0,
+        "max_value": 1560000.0,
+        "count": 2
+      },
+      {
+        "range_label": "1,560,000 - 1,700,000",
+        "min_value": 1560000.0,
+        "max_value": 1700000.0,
+        "count": 2
+      }
+    ],
+    "conversion_notes": [],
+    "insufficient_data": false,
+    "confidence": "Medium",
+    "confidence_reason": "Medium confidence: 12/12 records (100.0% coverage); moderate sample or partial field coverage."
+  },
+  "skills_analysis": {
+    "postings_with_descriptions": 12,
+    "total_postings": 12,
+    "top_skills": [
+      {
+        "skill": "SQL",
+        "count": 12,
+        "percentage": 100.0,
+        "sample_posting_ids": [
+          "fixture_in_1",
+          "fixture_in_2",
+          "fixture_in_3",
+          "fixture_in_4",
+          "fixture_in_5"
+        ]
+      },
+      {
+        "skill": "Python",
+        "count": 9,
+        "percentage": 75.0,
+        "sample_posting_ids": [
+          "fixture_in_1",
+          "fixture_in_2",
+          "fixture_in_4",
+          "fixture_in_5",
+          "fixture_in_6"
+        ]
+      },
+      {
+        "skill": "Excel",
+        "count": 6,
+        "percentage": 50.0,
+        "sample_posting_ids": [
+          "fixture_in_1",
+          "fixture_in_3",
+          "fixture_in_5",
+          "fixture_in_7",
+          "fixture_in_9"
+        ]
+      },
+      {
+        "skill": "Communication",
+        "count": 6,
+        "percentage": 50.0,
+        "sample_posting_ids": [
+          "fixture_in_1",
+          "fixture_in_2",
+          "fixture_in_5",
+          "fixture_in_6",
+          "fixture_in_9"
+        ]
+      },
+      {
+        "skill": "Statistics",
+        "count": 6,
+        "percentage": 50.0,
+        "sample_posting_ids": [
+          "fixture_in_3",
+          "fixture_in_4",
+          "fixture_in_7",
+          "fixture_in_8",
+          "fixture_in_11"
+        ]
+      },
+      {
+        "skill": "Tableau",
+        "count": 3,
+        "percentage": 25.0,
+        "sample_posting_ids": [
+          "fixture_in_1",
+          "fixture_in_5",
+          "fixture_in_9"
+        ]
+      },
+      {
+        "skill": "Data Analysis",
+        "count": 3,
+        "percentage": 25.0,
+        "sample_posting_ids": [
+          "fixture_in_1",
+          "fixture_in_5",
+          "fixture_in_9"
+        ]
+      },
+      {
+        "skill": "ETL",
+        "count": 3,
+        "percentage": 25.0,
+        "sample_posting_ids": [
+          "fixture_in_2",
+          "fixture_in_6",
+          "fixture_in_10"
+        ]
+      },
+      {
+        "skill": "Power BI",
+        "count": 3,
+        "percentage": 25.0,
+        "sample_posting_ids": [
+          "fixture_in_2",
+          "fixture_in_6",
+          "fixture_in_10"
+        ]
+      },
+      {
+        "skill": "Looker",
+        "count": 3,
+        "percentage": 25.0,
+        "sample_posting_ids": [
+          "fixture_in_3",
+          "fixture_in_7",
+          "fixture_in_11"
+        ]
+      },
+      {
+        "skill": "PostgreSQL",
+        "count": 3,
+        "percentage": 25.0,
+        "sample_posting_ids": [
+          "fixture_in_3",
+          "fixture_in_7",
+          "fixture_in_11"
+        ]
+      },
+      {
+        "skill": "Pandas",
+        "count": 3,
+        "percentage": 25.0,
+        "sample_posting_ids": [
+          "fixture_in_4",
+          "fixture_in_8",
+          "fixture_in_12"
+        ]
+      },
+      {
+        "skill": "BigQuery",
+        "count": 3,
+        "percentage": 25.0,
+        "sample_posting_ids": [
+          "fixture_in_4",
+          "fixture_in_8",
+          "fixture_in_12"
+        ]
+      }
+    ],
+    "confidence": "Medium",
+    "confidence_reason": "Medium confidence: 12/12 records (100.0% coverage); moderate sample or partial field coverage."
+  },
+  "insights": [
+    {
+      "category": "demand",
+      "title": "Active Market Volume & Employer Breadth",
+      "finding": "12 unique postings found across 12 named employers",
+      "confidence": "Medium",
+      "evidence_count": 12,
+      "sample_size": 12,
+      "explanation": "Medium confidence: 12/12 records (100.0% coverage); moderate sample or partial field coverage."
+    },
+    {
+      "category": "demand",
+      "title": "Posting Recency Velocity",
+      "finding": "8 of 12 postings (66.7%) were published within the last 7 days.",
+      "confidence": "Medium",
+      "evidence_count": 8,
+      "sample_size": 12,
+      "explanation": "Measures fresh active hiring demand vs stale listings."
+    },
+    {
+      "category": "compensation",
+      "title": "Disclosed Compensation Benchmark",
+      "finding": "Median annualized salary is INR 1,262,500 (Middle 50%: 1,131,250 - 1,525,000) across 12 disclosed records.",
+      "confidence": "Medium",
+      "evidence_count": 12,
+      "sample_size": 12,
+      "explanation": "Medium confidence: 12/12 records (100.0% coverage); moderate sample or partial field coverage."
+    },
+    {
+      "category": "skills",
+      "title": "Most Requested Core Capabilities",
+      "finding": "Top skills: SQL (100%), Python (75%), Excel (50%), Communication (50%), Statistics (50%)",
+      "confidence": "Medium",
+      "evidence_count": 12,
+      "sample_size": 12,
+      "explanation": "Medium confidence: 12/12 records (100.0% coverage); moderate sample or partial field coverage."
+    },
+    {
+      "category": "outlook",
+      "title": "Hiring Difficulty Assessment",
+      "finding": "Competitive: Steady hiring activity (12 postings across 12 employers) indicates multiple teams competing for similar profiles where pay transparency and JD clarity matter.",
+      "confidence": "Medium",
+      "evidence_count": 12,
+      "sample_size": 12,
+      "explanation": "Candidate supply data (active applicant pool size and response rates) is not available from job-posting feeds alone; this outlook reflects observed demand, employer competition, skill density, and compensation signals."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "alternative_titles": [
+      "Business Intelligence Analyst",
+      "Analytics Analyst",
+      "Product Data Analyst"
+    ],
+    "suggested_salary_band": "INR 1,131,250 - 1,525,000 per year (Middle 50% observed range)",
+    "top_skills_to_emphasize": [
+      "SQL",
+      "Python",
+      "Excel",
+      "Communication",
+      "Statistics",
+      "Tableau"
+    ],
+    "sourcing_notes": [
+      "Observed 12 distinct hiring employers; prioritize clear differentiation in job-ad copy.",
+      "Highlight top-requested skills (SQL, Python, Excel, Communication) early in the job description."
+    ]
+  },
+  "run_notes": {
+    "request_id": "sample_clear_01",
+    "thread_id": "thr_sample_clear_01",
+    "original_request": {
+      "role": "Data Analyst",
+      "location": "Bangalore",
+      "seniority": null,
+      "experience": "2-4 years",
+      "employment_type": "Full-time",
+      "work_mode": "any",
+      "currency": "INR",
+      "additional_requirements": null
+    },
+    "clarification_questions": [],
+    "clarification_answers": {},
+    "search_plan": {
+      "primary_title": "Data Analyst",
+      "alternative_titles": [
+        "Business Intelligence Analyst",
+        "Analytics Analyst",
+        "Product Data Analyst"
+      ],
+      "keywords": [
+        "Data",
+        "Analyst"
+      ],
+      "location": "Bangalore",
+      "location_scope": "city",
+      "country_code": "in",
+      "experience_band": "2-4 years",
+      "date_range_days": 30,
+      "target_postings": 36,
+      "broadening_strategy": [
+        "Retry 1: Query alternative closely related job titles and core keywords.",
+        "Retry 2: Relax employment/date filters (up to 60 days) and broaden city to metro/state scope."
+      ],
+      "planned_queries": [
+        {
+          "what": "Data Analyst",
+          "where": "Bangalore",
+          "country": "in",
+          "max_days_old": 30,
+          "full_time": true,
+          "permanent": true,
+          "rationale": "Primary exact role title in target location."
+        },
+        {
+          "what": "Business Intelligence Analyst",
+          "where": "Bangalore",
+          "country": "in",
+          "max_days_old": 30,
+          "full_time": true,
+          "permanent": true,
+          "rationale": "Primary close title variant to capture market breadth."
+        }
+      ]
+    },
+    "search_queries_executed": [
+      "in||data analyst||bangalore",
+      "in||business intelligence analyst||bangalore"
+    ],
+    "raw_postings_fetched": 36,
+    "unique_postings_analyzed": 12,
+    "fetch_attempts": 1,
+    "broadening_retries_used": 0,
+    "batches_processed": 1,
+    "llm_provider_used": null,
+    "jobs_source_used": "labeled_test_fixture (live ADZUNA keys absent)",
+    "assumptions": [],
+    "warnings": [
+      "TEST FIXTURE DATA ONLY: Generated without live Adzuna credentials; records are labeled fixtures and do NOT represent live market research."
+    ],
+    "errors": [],
+    "limitations": [
+      "Job postings reflect active open demand only and do not measure candidate supply or applicant pool depth.",
+      "Skill frequencies rely on terms explicitly written in job titles and API description snippets."
+    ]
+  }
+}
